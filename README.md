@@ -64,32 +64,14 @@ bishesh@github:~$ cat certs.txt
 
 ## <img src="assets/icons/projects.svg" height="32" align="absmiddle" />&nbsp; Featured Projects
 
-<table>
-<tr>
-<td align="center" width="170"><a href="https://github.com/bishesh-droid/network-based-ids-with-ml"><img src="assets/icons/ids.svg" width="56" height="56" alt="ML-IDS" /></a><br/><a href="https://github.com/bishesh-droid/network-based-ids-with-ml"><b>ML-IDS</b></a></td>
-<td>Network intrusion detection on live traffic or PCAPs, classified by a weighted-vote ML ensemble. Alerts are mapped to MITRE ATT&CK and can be sent to a SIEM, Slack or webhooks.<br/><br/><code>Scapy</code> <code>PyTorch</code> <code>XGBoost</code> <code>LightGBM</code> <code>FastAPI</code> <code>Prometheus</code> <code>Docker</code></td>
-</tr>
-<tr>
-<td align="center" width="170"><a href="https://github.com/bishesh-droid/ews-retention-platform"><img src="assets/icons/ews.svg" width="56" height="56" alt="Meridian EWS" /></a><br/><a href="https://github.com/bishesh-droid/ews-retention-platform"><b>Meridian EWS</b></a></td>
-<td>Early-warning platform that scores student dropout risk from academic and engagement signals, with role-based dashboards and LLM-written advisories.<br/><br/><code>FastAPI</code> <code>React</code> <code>PostgreSQL</code> <code>Redis</code> <code>Scikit-learn</code> <code>Alembic</code></td>
-</tr>
-<tr>
-<td align="center" width="170"><a href="https://github.com/bishesh-droid/video_notes_AI"><img src="assets/icons/videonotes.svg" width="56" height="56" alt="VideoNotes AI" /></a><br/><a href="https://github.com/bishesh-droid/video_notes_AI"><b>VideoNotes AI</b></a></td>
-<td>Turns a video or YouTube link into study notes through a six-stage async pipeline: transcription, key moments, best frames, then a PDF.<br/><br/><code>FastAPI</code> <code>Celery</code> <code>Whisper</code> <code>Claude</code> <code>CLIP</code> <code>React</code> <code>Docker</code></td>
-</tr>
-<tr>
-<td align="center" width="170"><a href="https://github.com/bishesh-droid/GuardSLM"><img src="assets/icons/guardslm.svg" width="56" height="56" alt="GuardSLM" /></a><br/><a href="https://github.com/bishesh-droid/GuardSLM"><b>GuardSLM</b></a></td>
-<td>Reproducible benchmark for small language models and LLM safety guards making ALLOW/BLOCK authorization decisions for web agents.<br/><br/><code>PyTorch</code> <code>Hugging Face</code> <code>Pytest</code></td>
-</tr>
-<tr>
-<td align="center" width="170"><a href="https://github.com/bishesh-droid/aws-cloud-scanner"><img src="assets/icons/aws.svg" width="56" height="56" alt="AWS Cloud Misconfiguration Scanner" /></a><br/><a href="https://github.com/bishesh-droid/aws-cloud-scanner"><b>AWS Cloud Misconfiguration Scanner</b></a></td>
-<td>Audits S3, IAM, EC2, RDS and CloudTrail for risky settings and returns severity-rated findings with steps to fix them.<br/><br/><code>Python</code> <code>Boto3</code> <code>AWS</code></td>
-</tr>
-<tr>
-<td align="center" width="170"><a href="https://github.com/bishesh-droid/memory_forensics_analyzer"><img src="assets/icons/memory.svg" width="56" height="56" alt="Memory Forensics Analyzer" /></a><br/><a href="https://github.com/bishesh-droid/memory_forensics_analyzer"><b>Memory Forensics Analyzer</b></a></td>
-<td>Automates Volatility 3 analysis of Windows and Linux memory dumps: hidden processes, injected code, rootkits, network connections.<br/><br/><code>Volatility 3</code> <code>YARA</code> <code>FastAPI</code></td>
-</tr>
-</table>
+| `ID` | `PROJECT` | `DOMAIN` | `STACK` |
+|:---:|:---|:---:|:---|
+| `0x01` | **[ML-IDS](https://github.com/bishesh-droid/network-based-ids-with-ml)**<br/><sub>Live-traffic intrusion detection with a weighted-vote ML ensemble and MITRE ATT&CK-mapped alerts</sub> | `network-sec` | `Scapy` `PyTorch` `XGBoost` `FastAPI` `Docker` |
+| `0x02` | **[Meridian EWS](https://github.com/bishesh-droid/ews-retention-platform)**<br/><sub>Student dropout-risk platform with role-based dashboards and LLM-written advisories</sub> | `full-stack · ml` | `FastAPI` `React` `PostgreSQL` `Redis` |
+| `0x03` | **[VideoNotes AI](https://github.com/bishesh-droid/video_notes_AI)**<br/><sub>Six-stage async pipeline that turns any video into study notes and a PDF</sub> | `gen-ai` | `Celery` `Whisper` `Claude` `CLIP` |
+| `0x04` | **[GuardSLM](https://github.com/bishesh-droid/GuardSLM)**<br/><sub>Benchmark for LLM safety guards on web-agent ALLOW/BLOCK decisions</sub> | `ai-security` | `PyTorch` `HuggingFace` `Pytest` |
+| `0x05` | **[AWS Cloud Scanner](https://github.com/bishesh-droid/aws-cloud-scanner)**<br/><sub>Audits S3, IAM, EC2, RDS and CloudTrail with severity-rated fixes</sub> | `cloud-sec` | `Python` `Boto3` `AWS` |
+| `0x06` | **[Memory Forensics Analyzer](https://github.com/bishesh-droid/memory_forensics_analyzer)**<br/><sub>Automated Volatility 3 triage of Windows and Linux memory dumps</sub> | `dfir` | `Volatility3` `YARA` `FastAPI` |
 
 <details>
 <summary><img src="assets/icons/more.svg" height="22" align="absmiddle" />&nbsp; <b>More things I've built</b></summary>
