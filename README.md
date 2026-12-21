@@ -1,120 +1,101 @@
-<h1 align="center">Bishesh Baruah</h1>
-<h3 align="center">Security Engineer · AI/ML Engineer · Full-Stack Developer · BITS Pilani '26</h3>
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=800&color=00F7A5&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Bishesh+Baruah+%F0%9F%91%8B;Security+Engineer+%7C+AI%2FML+Builder;Detection+%C2%B7+Forensics+%C2%B7+Cloud+Security;FastAPI+%C2%B7+PyTorch+%C2%B7+LLMs+%C2%B7+Docker" alt="Typing intro" />
+
+<p>
+  <a href="https://linkedin.com/in/bishesh2528"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:bisheshbaruah56@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/BITS_Pilani-2026-1f2937?style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=bishesh-droid&style=for-the-badge&color=00f7a5&label=PROFILE+VIEWS" />
+</p>
+
+</div>
+
+```bash
+bishesh@github:~$ whoami
+> Final-year @ BITS Pilani · Delhi, India · open to opportunities
+
+bishesh@github:~$ cat focus.txt
+> [security]  network detection · DFIR · AppSec · cloud security
+> [ai/ml]     ensemble models · LLM apps & RAG · guardrail evaluation
+> [infra]     FastAPI back ends · async workers · Dockerized deploys
+
+bishesh@github:~$ cat certs.txt
+> CompTIA IT Fundamentals (ITF+) · June 2025
+```
+
+---
+
+## ⚡ Tech Stack
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bishesh2528"><img src="https://img.shields.io/badge/LinkedIn-bishesh2528-0A66C2?style=flat&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/bishesh-droid"><img src="https://img.shields.io/badge/GitHub-bishesh--droid-181717?style=flat&logo=github&logoColor=white"/></a>
-  <a href="mailto:bisheshbaruah56@gmail.com"><img src="https://img.shields.io/badge/Email-bisheshbaruah56@gmail.com-D14836?style=flat&logo=gmail&logoColor=white"/></a>
-  <a href="https://bishesh-droid.surge.sh"><img src="https://img.shields.io/badge/Portfolio-bishesh--droid.surge.sh-00D4AA?style=flat&logo=googlechrome&logoColor=white"/></a>
+  <img src="https://skillicons.dev/icons?i=py,js,ts,bash,linux,git&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,fastapi,flask,redis,postgres&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,nginx,prometheus,aws,react,vite,tailwind&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/XGBoost-EB5B25?style=flat-square" />
+  <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square" />
+  <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square" />
+  <img src="https://img.shields.io/badge/Optuna-1E3A8A?style=flat-square" />
+  <img src="https://img.shields.io/badge/SHAP-FF0051?style=flat-square" />
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Whisper-111827?style=flat-square" />
+  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Scapy-00599C?style=flat-square" />
+  <img src="https://img.shields.io/badge/Volatility_3-8B0000?style=flat-square" />
+  <img src="https://img.shields.io/badge/YARA-6B21A8?style=flat-square" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-C8102E?style=flat-square" />
+  <img src="https://img.shields.io/badge/OWASP_Top_10-000000?style=flat-square&logo=owasp&logoColor=white" />
 </p>
 
 ---
 
-### About
+## 🚀 Featured Projects
 
-Final-year Civil Engineering student at **BITS Pilani** (2022–2026) building production systems across cybersecurity, AI/ML, and full-stack development. Author of **220+ repositories** spanning security tooling, LLM pipelines, and production platforms.
+| | Project | What it does | Stack |
+|:-:|---|---|---|
+| 🛡️ | [**ML-IDS**](https://github.com/bishesh-droid/network-based-ids-with-ml) | Network intrusion detection on live traffic or PCAPs, classified by a weighted-vote ML ensemble. Alerts are mapped to MITRE ATT&CK and can be sent to a SIEM, Slack or webhooks. | `Scapy` `PyTorch` `XGBoost` `LightGBM` `FastAPI` `Prometheus` `Docker` |
+| 🎓 | [**Meridian EWS**](https://github.com/bishesh-droid/ews-retention-platform) | Early-warning platform that scores student dropout risk from academic and engagement signals, with role-based dashboards and LLM-written advisories. | `FastAPI` `React` `PostgreSQL` `Redis` `Scikit-learn` `Alembic` |
+| 🎬 | [**VideoNotes AI**](https://github.com/bishesh-droid/video_notes_AI) | Turns a video or YouTube link into study notes through a six-stage async pipeline: transcription, key moments, best frames, then a PDF. | `FastAPI` `Celery` `Whisper` `Claude` `CLIP` `React` `Docker` |
+| 🤖 | [**GuardSLM**](https://github.com/bishesh-droid/GuardSLM) | Reproducible benchmark for small language models and LLM safety guards making ALLOW/BLOCK authorization decisions for web agents. | `PyTorch` `Hugging Face` `Pytest` |
+| ☁️ | [**AWS Cloud Misconfiguration Scanner**](https://github.com/bishesh-droid/aws-cloud-scanner) | Audits S3, IAM, EC2, RDS and CloudTrail for risky settings and returns severity-rated findings with steps to fix them. | `Python` `Boto3` `AWS` |
+| 🧠 | [**Memory Forensics Analyzer**](https://github.com/bishesh-droid/memory_forensics_analyzer) | Automates Volatility 3 analysis of Windows and Linux memory dumps: hidden processes, injected code, rootkits, network connections. | `Volatility 3` `YARA` `FastAPI` |
 
-Currently interning at **BITS Pilani Digital Learning Division** — building LLM-powered applications and RAG pipelines using LangChain, LlamaIndex, and FastAPI for production GenAI workflows.
+<details>
+<summary><b>🧰 More things I've built</b></summary>
+<br/>
 
-**Seeking roles in:** Security Engineering · Application Security · Cloud Security · AI/ML Engineering
+- **Security tooling:** Flask WAF, IDOR tester, log correlation engine, honeypots, YARA rule generator, IoT scanner, phishing and malware detectors
+- **Research implementations:** [SOFTS](https://github.com/bishesh-droid/SOFTS_Implementation) (NeurIPS 2024 time-series forecasting), [TVNet](https://github.com/bishesh-droid/TVNet-Anomaly-Detection) (time-series anomaly detection)
+- **Applied AI:** [SDC-V](https://github.com/bishesh-droid/SDC-V), a structural-design copilot that checks every LLM answer against a deterministic IS 456 calculator
 
----
-
-### Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-
-**Backend & Infrastructure**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-
-**AI / ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6F42C1?style=flat)
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat&logo=openai&logoColor=white)
-
-**Security**
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat&logo=portswigger&logoColor=white)
-![Volatility](https://img.shields.io/badge/Volatility_3-000000?style=flat)
-![Scapy](https://img.shields.io/badge/Scapy-2496ED?style=flat)
-
-**Domains**
-
-`AppSec & API Security` `Cloud Security (AWS)` `Network Security` `DFIR & Malware Analysis` `Threat Intelligence` `LLM/RAG Engineering` `ML-driven Security` `SOAR` `Cryptography` `OSINT` `ICS/IoT Security`
+</details>
 
 ---
 
-### Featured Projects
-
-**Production Platforms**
-
-| Project | Stack | Description |
-|---|---|---|
-| **VideoNotes AI** | FastAPI · Celery · Redis · PostgreSQL · React · Whisper · Claude · Docker | Self-hosted video-to-notes platform: 6-stage async pipeline (FFmpeg → Whisper → Claude key-moment detection → fact-checking → PDF), WebSocket progress, Docker Compose across 6 services |
-| **Meridian EWS** | FastAPI · React · Redis · PostgreSQL · Gemini/Claude · Docker | Enterprise student retention platform: ML risk scoring across 7 engagement signals, LLM waterfall fallback, FERPA-compliant audit logs, JWT/RTR auth, RBAC, Alembic migrations |
-| **OctaFX Swing Trader** | FastAPI · Celery · Redis · LightGBM · Optuna · MetaApi · Docker | Automated MT4/MT5 trading: per-symbol LightGBM models with Optuna tuning, PSI/KS drift detection, HMAC webhooks, circuit breaker, trailing stops, economic calendar blackout |
-
-**Security & Forensics**
-
-| Project | Description |
-|---|---|
-| [network-based-ids-with-ml](https://github.com/bishesh-droid/network-based-ids-with-ml) | Production ML-IDS: 7 model architectures (Ensemble, CNN, LSTM, Transformer, Autoencoder, IForest, OCSVM) across 3 benchmark datasets, YARA/DPI, MITRE ATT&CK mapping, real-time packet/flow analysis, REST API with dashboard |
-| [memory_forensics_analyzer](https://github.com/bishesh-droid/memory_forensics_analyzer) | Production memory forensics platform: 20+ plugins, YARA scanning, rootkit/injection/anomaly detection, MITRE ATT&CK mapping, VirusTotal/OTX integration, STIX export, case management, REST API, 3-tier licensing |
-| [automated-malware-sandbox](https://github.com/bishesh-droid/automated-malware-sandbox) | Dynamic malware analysis in isolated VirtualBox VMs — logs filesystem, registry, network, and process activity with structured IOC reports |
-| [aws-cloud-scanner](https://github.com/bishesh-droid/aws-cloud-scanner) | AWS misconfiguration auditor: IAM, S3, security groups, CloudTrail analysis with least-privilege remediation guidance |
-| [flask-waf](https://github.com/bishesh-droid/flask-waf) | Reverse-proxy WAF detecting SQLi, XSS, path traversal, command injection with configurable rule engine |
-| [IoT-Guardian-Scanner](https://github.com/bishesh-droid/IoT-Guardian-Scanner) | Network IoT scanner: ARP discovery, TCP port scanning, service fingerprinting, default credential brute-force |
-
----
-
-### Certifications
-
-| Certification | Issuer | Year |
-|---|---|---|
-| Google Cybersecurity Professional Certificate | Google | 2025 |
-| CompTIA A+ | CompTIA | 2025 |
-| CompTIA IT Fundamentals (ITF+) | CompTIA | 2024 |
-
----
-
-### GitHub Stats
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=bishesh-droid&theme=dark&hide_border=true" height="150"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bishesh-droid&theme=react-dark&hide_border=true&area=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bishesh-droid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bishesh-droid&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=bishesh-droid&theme=tokyonight&hide_border=true" />
+</p>
 
 <p align="center">
-  Open to <strong>Security Engineering</strong>, <strong>Application Security</strong>, <strong>Cloud Security</strong>, and <strong>AI/ML Engineering</strong> roles.<br/>
-  <a href="https://www.linkedin.com/in/bishesh2528">LinkedIn</a> · <a href="https://bishesh-droid.surge.sh">Portfolio</a> · <a href="mailto:bisheshbaruah56@gmail.com">bisheshbaruah56@gmail.com</a>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bishesh-droid&theme=tokyo-night&hide_border=true&area=true" />
 </p>
