@@ -12,7 +12,7 @@
 </div>
 
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="whoami: aspiring software engineer at BITS Pilani, Delhi, open to SWE roles; focus: security, AI/ML, infra; certification: CompTIA ITF+" />
+  <img src="assets/terminal.svg" width="100%" alt="whoami: aspiring software engineer from BITS Pilani, Bengaluru, open to SWE roles; focus: security, AI/ML, infra; certification: CompTIA ITF+" />
 </p>
 
 ---

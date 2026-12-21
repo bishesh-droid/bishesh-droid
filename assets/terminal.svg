@@ -24,7 +24,7 @@
   <g font-size="15">
     <!-- whoami -->
     <text x="24" y="72"><tspan fill="#00f7a5" filter="url(#glow)">bishesh@github</tspan><tspan fill="#6b7280">:</tspan><tspan fill="#22d3ee">~</tspan><tspan fill="#6b7280">$</tspan><tspan fill="#e5e7eb" dx="10">whoami</tspan></text>
-    <text x="24" y="96"><tspan fill="#22d3ee">›</tspan><tspan fill="#c9d1d9" x="44">Aspiring software engineer · BITS Pilani · Delhi ·</tspan><tspan fill="#00f7a5" dx="9">open to SWE roles</tspan></text>
+    <text x="24" y="96"><tspan fill="#22d3ee">›</tspan><tspan fill="#c9d1d9" x="44">Aspiring software engineer · BITS Pilani · Bengaluru ·</tspan><tspan fill="#00f7a5" dx="9">open to SWE roles</tspan></text>
 
     <!-- focus -->
     <text x="24" y="134"><tspan fill="#00f7a5" filter="url(#glow)">bishesh@github</tspan><tspan fill="#6b7280">:</tspan><tspan fill="#22d3ee">~</tspan><tspan fill="#6b7280">$</tspan><tspan fill="#e5e7eb" dx="10">cat focus.txt</tspan></text>
