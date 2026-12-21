@@ -17,7 +17,7 @@ bishesh@github:~$ whoami
 
 bishesh@github:~$ cat focus.txt
 > [security]  network detection · DFIR · AppSec · cloud security
-> [ai/ml]     ensemble models · LLM apps & RAG · guardrail evaluation
+> [ai/ml]     ensemble models · LLM apps & RAG · verified LLM output
 > [infra]     FastAPI back ends · async workers · Dockerized deploys
 
 bishesh@github:~$ cat certs.txt
@@ -69,7 +69,7 @@ bishesh@github:~$ cat certs.txt
 | `0x01` | **[ML-IDS](https://github.com/bishesh-droid/network-based-ids-with-ml)**<br/><sub>Live-traffic intrusion detection with a weighted-vote ML ensemble and MITRE ATT&CK-mapped alerts</sub> | `network-sec` | `Scapy` `PyTorch` `XGBoost` `FastAPI` `Docker` |
 | `0x02` | **[Meridian EWS](https://github.com/bishesh-droid/ews-retention-platform)**<br/><sub>Student dropout-risk platform with role-based dashboards and LLM-written advisories</sub> | `full-stack · ml` | `FastAPI` `React` `PostgreSQL` `Redis` |
 | `0x03` | **[VideoNotes AI](https://github.com/bishesh-droid/video_notes_AI)**<br/><sub>Six-stage async pipeline that turns any video into study notes and a PDF</sub> | `gen-ai` | `Celery` `Whisper` `Claude` `CLIP` |
-| `0x04` | **[GuardSLM](https://github.com/bishesh-droid/GuardSLM)**<br/><sub>Benchmark for LLM safety guards on web-agent ALLOW/BLOCK decisions</sub> | `ai-security` | `PyTorch` `HuggingFace` `Pytest` |
+| `0x04` | **[SDC-V](https://github.com/bishesh-droid/SDC-V)**<br/><sub>Structural design copilot: LLM drafts, a deterministic IS 456 verifier owns every number</sub> | `ai-safety · civil` | `FastAPI` `Gemini` `QLoRA` `Pytest` |
 | `0x05` | **[AWS Cloud Scanner](https://github.com/bishesh-droid/aws-cloud-scanner)**<br/><sub>Audits S3, IAM, EC2, RDS and CloudTrail with severity-rated fixes</sub> | `cloud-sec` | `Python` `Boto3` `AWS` |
 | `0x06` | **[Memory Forensics Analyzer](https://github.com/bishesh-droid/memory_forensics_analyzer)**<br/><sub>Automated Volatility 3 triage of Windows and Linux memory dumps</sub> | `dfir` | `Volatility3` `YARA` `FastAPI` |
 
@@ -79,7 +79,6 @@ bishesh@github:~$ cat certs.txt
 
 - **Security tooling:** Flask WAF, IDOR tester, log correlation engine, honeypots, YARA rule generator, IoT scanner, phishing and malware detectors
 - **Research implementations:** [SOFTS](https://github.com/bishesh-droid/SOFTS_Implementation) (NeurIPS 2024 time-series forecasting), [TVNet](https://github.com/bishesh-droid/TVNet-Anomaly-Detection) (time-series anomaly detection)
-- **Applied AI:** [SDC-V](https://github.com/bishesh-droid/SDC-V), a structural-design copilot that checks every LLM answer against a deterministic IS 456 calculator
 
 </details>
 
