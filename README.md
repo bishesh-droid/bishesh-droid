@@ -11,18 +11,9 @@
 
 </div>
 
-```bash
-bishesh@github:~$ whoami
-> Final-year @ BITS Pilani · Delhi, India · open to opportunities
-
-bishesh@github:~$ cat focus.txt
-> [security]  network detection · DFIR · AppSec · cloud security
-> [ai/ml]     ensemble models · LLM apps & RAG · verified LLM output
-> [infra]     FastAPI back ends · async workers · Dockerized deploys
-
-bishesh@github:~$ cat certs.txt
-> CompTIA IT Fundamentals (ITF+) · June 2025
-```
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="whoami: final-year at BITS Pilani, Delhi, open to opportunities; focus: security, AI/ML, infra; certification: CompTIA ITF+" />
+</p>
 
 ---
 
