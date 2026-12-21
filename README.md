@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=800&color=00F7A5&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Bishesh+Baruah;Aspiring+Software+Engineer;Security+%C2%B7+AI%2FML+%C2%B7+Back-end+Systems;2027%3A+DSA+in+C%2B%2B+%C2%B7+Full-stack+%C2%B7+System+Design" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=800&color=00F7A5&center=true&vCenter=true&width=700&lines=Hi%2C+I%27m+Bishesh+Baruah;Aspiring+Software+Engineer;Security+%C2%B7+AI%2FML+%C2%B7+Back-end+Systems;Python+%C2%B7+FastAPI+%C2%B7+PyTorch+%C2%B7+Docker" alt="Typing intro" />
 
 <p>
   <a href="https://linkedin.com/in/bishesh2528"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -12,7 +12,7 @@
 </div>
 
 <p align="center">
-  <img src="assets/terminal.svg" width="100%" alt="whoami: aspiring software engineer at BITS Pilani, Delhi, open to SWE roles; learning DSA in C++, full-stack JS, system design and Android; focus: security, AI/ML, infra; certification: CompTIA ITF+" />
+  <img src="assets/terminal.svg" width="100%" alt="whoami: aspiring software engineer at BITS Pilani, Delhi, open to SWE roles; focus: security, AI/ML, infra; certification: CompTIA ITF+" />
 </p>
 
 ---
@@ -72,32 +72,6 @@
 - **Research implementations:** [SOFTS](https://github.com/bishesh-droid/SOFTS_Implementation) (NeurIPS 2024 time-series forecasting), [TVNet](https://github.com/bishesh-droid/TVNet-Anomaly-Detection) (time-series anomaly detection)
 
 </details>
-
----
-
-## <img src="assets/icons/roadmap.svg" height="32" align="absmiddle" />&nbsp; 2027 Roadmap: learning in public
-
-Turning what I've built into broad software engineering fluency. One milestone a month, each with something shipped to GitHub.
-
-| `PHASE` | `WINDOW` | `TRACK` | `SHIP` | `STATUS` |
-|:---:|:---|:---|:---|:---:|
-| `01` | Jan 2027 | Python deep dive · Git · Linux shell | CLI tool + 30 easy problems | `queued` |
-| `02` | Feb 2027 | Data structures & algorithms in C++ | public `dsa-notes` repo · 80 problems | `queued` |
-| `03` | Mar 2027 | HTML · CSS · JavaScript · Node · Express | portfolio site · browser games · 120+ problems | `queued` |
-| `04` | Apr 2027 | REST APIs · PostgreSQL · auth · React · Docker | deployed full-stack app with tests · 150+ problems | `queued` |
-| `05` | May 2027 | OS · networking · DBMS · system design | capstone feature · mock interviews | `queued` |
-| `06` | Jun–Jul 2027 | Kotlin · Android · MVVM · Room · Retrofit | Android app talking to my own API | `queued` |
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/System_Design-1E3A8A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
-  <br/><sub>currently learning</sub>
-</p>
 
 ---
 
