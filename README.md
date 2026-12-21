@@ -26,7 +26,7 @@ bishesh@github:~$ cat certs.txt
 
 ---
 
-## <img src="assets/icons/stack.svg" width="30" align="center" />&nbsp; Tech Stack
+## <img src="assets/icons/stack.svg" height="32" align="absmiddle" />&nbsp; Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,js,ts,bash,linux,git&theme=dark" /><br/>
@@ -62,19 +62,37 @@ bishesh@github:~$ cat certs.txt
 
 ---
 
-## <img src="assets/icons/projects.svg" width="30" align="center" />&nbsp; Featured Projects
+## <img src="assets/icons/projects.svg" height="32" align="absmiddle" />&nbsp; Featured Projects
 
-| | Project | What it does | Stack |
-|:-:|---|---|---|
-| <img src="assets/icons/ids.svg" width="40" align="center" /> | [**ML-IDS**](https://github.com/bishesh-droid/network-based-ids-with-ml) | Network intrusion detection on live traffic or PCAPs, classified by a weighted-vote ML ensemble. Alerts are mapped to MITRE ATT&CK and can be sent to a SIEM, Slack or webhooks. | `Scapy` `PyTorch` `XGBoost` `LightGBM` `FastAPI` `Prometheus` `Docker` |
-| <img src="assets/icons/ews.svg" width="40" align="center" /> | [**Meridian EWS**](https://github.com/bishesh-droid/ews-retention-platform) | Early-warning platform that scores student dropout risk from academic and engagement signals, with role-based dashboards and LLM-written advisories. | `FastAPI` `React` `PostgreSQL` `Redis` `Scikit-learn` `Alembic` |
-| <img src="assets/icons/videonotes.svg" width="40" align="center" /> | [**VideoNotes AI**](https://github.com/bishesh-droid/video_notes_AI) | Turns a video or YouTube link into study notes through a six-stage async pipeline: transcription, key moments, best frames, then a PDF. | `FastAPI` `Celery` `Whisper` `Claude` `CLIP` `React` `Docker` |
-| <img src="assets/icons/guardslm.svg" width="40" align="center" /> | [**GuardSLM**](https://github.com/bishesh-droid/GuardSLM) | Reproducible benchmark for small language models and LLM safety guards making ALLOW/BLOCK authorization decisions for web agents. | `PyTorch` `Hugging Face` `Pytest` |
-| <img src="assets/icons/aws.svg" width="40" align="center" /> | [**AWS Cloud Misconfiguration Scanner**](https://github.com/bishesh-droid/aws-cloud-scanner) | Audits S3, IAM, EC2, RDS and CloudTrail for risky settings and returns severity-rated findings with steps to fix them. | `Python` `Boto3` `AWS` |
-| <img src="assets/icons/memory.svg" width="40" align="center" /> | [**Memory Forensics Analyzer**](https://github.com/bishesh-droid/memory_forensics_analyzer) | Automates Volatility 3 analysis of Windows and Linux memory dumps: hidden processes, injected code, rootkits, network connections. | `Volatility 3` `YARA` `FastAPI` |
+<table>
+<tr>
+<td align="center" width="170"><a href="https://github.com/bishesh-droid/network-based-ids-with-ml"><img src="assets/icons/ids.svg" width="56" height="56" alt="ML-IDS" /></a><br/><a href="https://github.com/bishesh-droid/network-based-ids-with-ml"><b>ML-IDS</b></a></td>
+<td>Network intrusion detection on live traffic or PCAPs, classified by a weighted-vote ML ensemble. Alerts are mapped to MITRE ATT&CK and can be sent to a SIEM, Slack or webhooks.<br/><br/><code>Scapy</code> <code>PyTorch</code> <code>XGBoost</code> <code>LightGBM</code> <code>FastAPI</code> <code>Prometheus</code> <code>Docker</code></td>
+</tr>
+<tr>
+<td align="center" width="170"><a href="https://github.com/bishesh-droid/ews-retention-platform"><img src="assets/icons/ews.svg" width="56" height="56" alt="Meridian EWS" /></a><br/><a href="https://github.com/bishesh-droid/ews-retention-platform"><b>Meridian EWS</b></a></td>
+<td>Early-warning platform that scores student dropout risk from academic and engagement signals, with role-based dashboards and LLM-written advisories.<br/><br/><code>FastAPI</code> <code>React</code> <code>PostgreSQL</code> <code>Redis</code> <code>Scikit-learn</code> <code>Alembic</code></td>
+</tr>
+<tr>
+<td align="center" width="170"><a href="https://github.com/bishesh-droid/video_notes_AI"><img src="assets/icons/videonotes.svg" width="56" height="56" alt="VideoNotes AI" /></a><br/><a href="https://github.com/bishesh-droid/video_notes_AI"><b>VideoNotes AI</b></a></td>
+<td>Turns a video or YouTube link into study notes through a six-stage async pipeline: transcription, key moments, best frames, then a PDF.<br/><br/><code>FastAPI</code> <code>Celery</code> <code>Whisper</code> <code>Claude</code> <code>CLIP</code> <code>React</code> <code>Docker</code></td>
+</tr>
+<tr>
+<td align="center" width="170"><a href="https://github.com/bishesh-droid/GuardSLM"><img src="assets/icons/guardslm.svg" width="56" height="56" alt="GuardSLM" /></a><br/><a href="https://github.com/bishesh-droid/GuardSLM"><b>GuardSLM</b></a></td>
+<td>Reproducible benchmark for small language models and LLM safety guards making ALLOW/BLOCK authorization decisions for web agents.<br/><br/><code>PyTorch</code> <code>Hugging Face</code> <code>Pytest</code></td>
+</tr>
+<tr>
+<td align="center" width="170"><a href="https://github.com/bishesh-droid/aws-cloud-scanner"><img src="assets/icons/aws.svg" width="56" height="56" alt="AWS Cloud Misconfiguration Scanner" /></a><br/><a href="https://github.com/bishesh-droid/aws-cloud-scanner"><b>AWS Cloud Misconfiguration Scanner</b></a></td>
+<td>Audits S3, IAM, EC2, RDS and CloudTrail for risky settings and returns severity-rated findings with steps to fix them.<br/><br/><code>Python</code> <code>Boto3</code> <code>AWS</code></td>
+</tr>
+<tr>
+<td align="center" width="170"><a href="https://github.com/bishesh-droid/memory_forensics_analyzer"><img src="assets/icons/memory.svg" width="56" height="56" alt="Memory Forensics Analyzer" /></a><br/><a href="https://github.com/bishesh-droid/memory_forensics_analyzer"><b>Memory Forensics Analyzer</b></a></td>
+<td>Automates Volatility 3 analysis of Windows and Linux memory dumps: hidden processes, injected code, rootkits, network connections.<br/><br/><code>Volatility 3</code> <code>YARA</code> <code>FastAPI</code></td>
+</tr>
+</table>
 
 <details>
-<summary><img src="assets/icons/more.svg" width="22" align="center" />&nbsp; <b>More things I've built</b></summary>
+<summary><img src="assets/icons/more.svg" height="22" align="absmiddle" />&nbsp; <b>More things I've built</b></summary>
 <br/>
 
 - **Security tooling:** Flask WAF, IDOR tester, log correlation engine, honeypots, YARA rule generator, IoT scanner, phishing and malware detectors
@@ -85,15 +103,11 @@ bishesh@github:~$ cat certs.txt
 
 ---
 
-## <img src="assets/icons/stats.svg" width="30" align="center" />&nbsp; GitHub Stats
+## <img src="assets/icons/stats.svg" height="32" align="absmiddle" />&nbsp; GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bishesh-droid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bishesh-droid&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=bishesh-droid&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://streak-stats.demolab.com?user=bishesh-droid&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bishesh-droid&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 <p align="center">
